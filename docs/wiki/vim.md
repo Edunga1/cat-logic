@@ -5,6 +5,8 @@ created: 2022-11-27
 
 터미널 기반 텍스트 편집기.
 
+![Vim editor](./res/vim-editor.png)
+
 vim 포크 버전인 [neovim](https://github.com/neovim/neovim)을 사용중이다.
 neovim은 호환성이 유지돼서 vim에서 바로 넘어가더라도 큰 문제가 없다.
 기존 vim 설정을 조금 수정해야 하는데, neovim 메뉴얼 `:h nvim-from-vim`에 잘 설명되어 있다.

@@ -5,6 +5,8 @@ created: 2024-09-17
 
 Godot은 오픈소스 게임 엔진이다.
 
+![Godot editor](./res/godot-editor.png)
+
 Scene 저장 시 스크립트가 자동 포매팅된다.
 Godot 에디터 설정이 Tab 및 4칸이 기본 설정인데,
 `Editor` > `Editor Settings` > `Text Editor` > `Indent`에서 변경할 수 있다.
