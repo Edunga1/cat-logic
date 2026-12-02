@@ -5,6 +5,9 @@ created: 2023-10-27
 
 텍스트 기반 마크업 언어.
 
+GitHub가 README.md 지원 등으로 대중화에 힘썻다.
+특히 [gfm](https://github.github.com/gfm/)이라 부르는 GitHub Flavored Markdown는 취소선, Task Lists 등 유용한 확장 문법을 제공한다.
+
 ## Marksman
 
 Marksman은 markdown 파일을 위한 [Language Server](./language-server-protocol.md)이다.
@@ -20,9 +23,6 @@ https://github.com/artempyanykh/marksman
 - 내부 문서 링크로 이동: `c-]`
 - 위키 링크 `[[...]]`, 마크다운 링크 `[ref]: http://example.com "Title"`를 지원
 
-[상대 경로를 자동 완성하지 못하는 문제](https://github.com/artempyanykh/marksman/issues/182)가 있다.
-항상 프로젝트 루트 기준으로 링크 완성을 해준다.
-
 한글이 포함되면 링크 자동완성을 못하는 문제가 있다.\
 예를 들어 `한글 [link]()` 중 소괄호 내에서 자동완성이 안된다. `한글 [link](` 중에서는 된다.
 
@@ -32,14 +32,13 @@ https://github.com/artempyanykh/marksman
 
 https://github.com/artempyanykh/marksman/issues/182
 
-항상 절대 경로를 기준으로 자동 완성한다.
-자동 완성 목록엔 `docs/wiki/foo.md`로 보여주지만, 실제 삽입 시엔 `/docs/wiki/foo.md`로 삽입된다.
+항상 프로젝트 루트를 기준으로 절대 경로만 자동 완성한다.
+예를들어 자동 완성 후보로 `docs/wiki/foo.md`를 보여주지만, 선택 시 `/docs/wiki/foo.md`로 삽입된다.
 반면 Wiki 링크 스타일은 잘 동작하는데, 보여주는 것(`foo`)과 삽입하는 것(`[[foo]]`)이 일치한다.
 
-Marksman의 심볼 참조는 잘 동작해서, vim에서 `ctrl-]`로 이동은 된다.
-하지만 markdown 도구들, wiki.vim을 주로 사용하는데 wiki.vim은 절대 경로 링크를 지원하지 않는다.
+상대 경로 참조는 잘 동작해서 vim에서 tag jump(`c-]`)는 동작한다.
 
-이 문제는 23년 3월에 보고되어, 26년 1월에도 해결되지 않은 오래된 문제다.
+23년 3월에 보고되어, 26년 12월에도 해결되지 않은 묵은 문제다.
 
 ## Vim 관련
 
@@ -53,13 +52,12 @@ JetBrains의 문서 작성 도구.
 
 https://www.jetbrains.com/writerside/
 
-마크다운을 제공하지만 Writerside만의 기능이 꽤 많다.
+마크다운 파일 지원과 함께 Writerside만의 기능이 꽤 많다.
 
-Standalone 앱으로 제공되었다가, [2025년 3월 20일을 끝](https://blog.jetbrains.com/writerside/2025/03/sunsetting-writerside-ide)으로 플러그인 형태로만 제공한다.
-
-테마와 레이아웃이 JetBrains의 공식 문서과 같아서 퀄리티가 기본적으로 좋다.
+**Standalone 앱으로 제공되었다가, [2025년 3월 20일을 끝](https://blog.jetbrains.com/writerside/2025/03/sunsetting-writerside-ide)으로 플러그인 형태로만 제공한다.**
 
 에디터에서 작성하면 미리보기를 제공하는데, 로컬 호스팅하여 보여준다.
+테마와 레이아웃이 JetBrains의 공식 문서과 같아서 퀄리티가 높은편.
 
 파일이 로컬에 저장은 되지만, [Git 저장소와 연동하는 것을 권장하고 있다](https://www.jetbrains.com/idea/guide/tutorials/creating-a-project-from-github/the-git-tool-window/).
 
