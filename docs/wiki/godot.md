@@ -28,18 +28,18 @@ Scene 파일인 `.tscn`은 사람이 읽을 수 있는 형태로 저장된다.
 CLI에 대한 정보는: https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html
 
 [LSP](/docs/wiki/language-server-protocol.md)를 Godot 에디터가 지원한다.
-Godot 에디터에서 LSP 서버 실행 옵션을 킨 후 외부 에디터에서 연결하면 된다.
-Godot 에디터와 외부 에디터를 동시에 켜야 하는 점은 아쉽다.
-스탠드얼론 버전이 있었던 거 같은데..
+Godot 에디터에서 LSP 서버 시작을 활성화할 수 있다.
+즉, LSP를 위해선 에디터를 실행해 두어야 한다는 점.
 
-에디터의 버전 매니저가 없다.
-특정 버전에서 개발을 시작했다면 계속 그 버전을 사용해야 한다.
-Godot 에디터의 버전이 업데이트 되면, 프로젝트 파일 등 에디터로 여는 순간 자동 마이그레이션이 된다.
-특히 [Godot 4.4에는 UID](https://godotengine.org/article/uid-changes-coming-to-godot-4-4/) 개념이 추가되어 파일마다 UID 파일이 생성된다.
+프로젝트 버전과 에디터 버전이 다르면, 에디터는 마이그레이션을 진행한다.
+구 버전을 유지하려면 해당 버전의 에디터로 작업해야 한다는 점이 단점.
+
+[Godot 4.4에는 UID](https://godotengine.org/article/uid-changes-coming-to-godot-4-4/) 개념이 추가되어 파일마다 UID 파일이 생성된다.
 
 ## 튜토리얼
 
-공식 사이트에서 [간단한 2D 닷지 게임](https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html)을 만드는 과정을 소개한다.
+공식 사이트에서 제공하는 [간단한 2D 닷지 게임](https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html).
+
 1시간 정도 소요된다. 에셋만 다운로드 받으면 바로 시작할 수 있다.
 애니메이션, 사운드, 물리학, 스크립트 등 기본적인 기능을 다룬다.
 
