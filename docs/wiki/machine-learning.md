@@ -830,6 +830,22 @@ Claude Code 구독 모델이더라도 CLIProxyAPI를 통해서 API로 사용할 
 [3월에 Claude Code 구독 금지되었다는 사례](https://github.com/router-for-me/CLIProxyAPI/discussions/2244)가 많다.
 구독형 모델의 임의 사용은 [OpenClaw을 겨냥한 정책 변경](https://news.hada.io/topic?id=28190)이 먼저 있었다.
 
+### Meta Muse
+
+Meta의 AI 에이전트.
+
+[Muse: Meta&#039;s personal AI agent, features & capabilities](https://ai.meta.com/muse/)
+
+ChatGPT와 같은 챗봇과 코딩 에이전트, Computer use를 제공한다.
+
+특히 화제가 되는 것은 사실상 무제한에 가까운 토큰 제공이다.
+[Muse 구독 정보 | Meta 고객 센터 | Meta (ko)](https://www.meta.com/ko-kr/help/subscriptions/1021145227643680/) 따르면, 월 20달러 요금제는 토큰 5억 개를 제공한다.
+무료 플랜 또한 토큰 1억 개를 제공한다.
+토큰은 모델이나 벤더사에 따라 정도가 다르지만 그래도 상당히 많은 양이다.
+
+2026년 12월 기준, 한국에서는 Computer use 기능은 제공하지 않는다. 챗봇만 가능.
+일본은 10월에 출시되어서 조만간 출시되지 않을까.
+
 ## Hugging Face
 
 머신러닝으로 어플리케이션을 구축하는 개발 도구를 만들고,
