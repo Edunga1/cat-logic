@@ -163,6 +163,14 @@ Kotlin Scratch를 사용해야 한다면, Kotlin Notebook이 대안으로 괜찮
 Scratch 처럼 프로젝트를 의존성으로 추가할 수 있고, Interactive 실행이 가능하다.
 Jupyter Notebook를 사용해보았다면 특히나.
 
+### 심볼 검색
+
+클래스(`command + o`), 파일(`command + shift + o`) 등 심볼 검색에 라인 번호를 붙여서 검색할 수 있다.
+
+![IJ Search with line number](./res/intellij-search-with-line-number.png)
+
+`MyClass.kt:72`같은 형식도 가능.
+
 ## DataGrip
 
 MySQL Workbench, Sequel Pro 등 몇 가지 무료 데이터베이스 클라이언트를 사용해 보았지만, 유료인 DataGrip이 가장 편리했다.
