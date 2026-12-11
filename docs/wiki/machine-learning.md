@@ -834,17 +834,20 @@ Claude Code 구독 모델이더라도 CLIProxyAPI를 통해서 API로 사용할 
 
 Meta의 AI 에이전트.
 
-[Muse: Meta&#039;s personal AI agent, features & capabilities](https://ai.meta.com/muse/)
+[Muse: Meta's personal AI agent, features & capabilities](https://ai.meta.com/muse/)
 
 ChatGPT와 같은 챗봇과 코딩 에이전트, Computer use를 제공한다.
 
 특히 화제가 되는 것은 사실상 무제한에 가까운 토큰 제공이다.
-[Muse 구독 정보 | Meta 고객 센터 | Meta (ko)](https://www.meta.com/ko-kr/help/subscriptions/1021145227643680/) 따르면, 월 20달러 요금제는 토큰 5억 개를 제공한다.
-무료 플랜 또한 토큰 1억 개를 제공한다.
+[Muse 고객센터 구독 정보](https://www.meta.com/ko-kr/help/subscriptions/1021145227643680/)에 따르면, 월 20달러 요금제는 토큰 5억 개를 제공한다.
+무료 플랜 또한 주간 토큰 1억 개를 제공한다.
 토큰은 모델이나 벤더사에 따라 정도가 다르지만 그래도 상당히 많은 양이다.
 
-2026년 12월 기준, 한국에서는 Computer use 기능은 제공하지 않는다. 챗봇만 가능.
-일본은 10월에 출시되어서 조만간 출시되지 않을까.
+[Meta의 개인 AI 에이전트 ‘Muse’ 한국 출시 | Meta 소개](https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/)\
+12월 10일 한국에 Muse가 출시되었다.
+
+모델은 고정적이다.
+작업에 따라 메인 챗봇과 처리 에이전트가 분리되어 있는 것으로 보인다.
 
 ## Hugging Face
 
