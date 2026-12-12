@@ -836,7 +836,7 @@ Meta의 AI 에이전트.
 
 [Muse: Meta's personal AI agent, features & capabilities](https://ai.meta.com/muse/)
 
-ChatGPT와 같은 챗봇과 코딩 에이전트, Computer use를 제공한다.
+ChatGPT와 같은 챗봇과 클라우드 computer use를 제공한다.
 
 특히 화제가 되는 것은 사실상 무제한에 가까운 토큰 제공이다.
 [Muse 고객센터 구독 정보](https://www.meta.com/ko-kr/help/subscriptions/1021145227643680/)에 따르면, 월 20달러 요금제는 토큰 5억 개를 제공한다.
@@ -848,6 +848,12 @@ ChatGPT와 같은 챗봇과 코딩 에이전트, Computer use를 제공한다.
 
 모델은 고정적이다.
 작업에 따라 메인 챗봇과 처리 에이전트가 분리되어 있는 것으로 보인다.
+
+Computer use는 Muse가 작업하는 공간이다.
+프로그램을 실행하거나 코딩 등 작업을 사용자별 샌드박스 환경에서 수행한다고 한다.
+
+코딩의 경우 Muse가 서버를 호스팅하고, 브라우저를 통해 접근하도록 시켰는데,
+접근할 수 없었다. 아마도 뮤즈 브라우저 환경과 격리된 것으로 보인다.
 
 ## Hugging Face
 
