@@ -172,6 +172,22 @@ AGI의 도래라고 평가하는 사람도 있다. 그만큼 성능이 뛰어나
 [수능 벤치](https://gall.dcinside.com/thesingularity/1389937)를 보면 입력 토큰의 절반 정도라고 한다.
 다른 모델의 경우 대부분 출력 토큰이 입력 토큰을 상회한다.
 
+### Skydive
+
+2026년 12월 14일에 공개된 OpenAI의 에이전트.
+Pro 사용자에게 공개되며 Pro 100 사용자 기준 주 5시간만 제공한다.
+
+[Meet Skydive](https://openai.com/index/meet-skydive/)
+
+비디오, 오디오, 텍스트의 추론 방법을 개선해서 기존 Computer use 보다 10배 이상 빠르게 처리했다고 한다.
+
+[마인크래프트 플레이 영상](https://x.com/ValsAI/status/2132620448202637597)을 보면 용암에 빠지자 물 양동이로 막고, 음식을 먹는다.
+Sota AI에서 실시간 플레이가 가능한 수준이다.
+
+손 글씨 영상을 보고 글씨를 추적하는 테스트를 진행했고, 맞췄다.
+- [gpt 6.3 astra can figure out HIDDEN HANDWRITTEN MESSAGES simply using video + audio footage](https://x.com/techguyver/status/2131599554143510807)
+- [Astra 6.3한테 나도 한번 종이 안 보고 글씨 추적 맡겨 봄](https://gall.dcinside.com/thesingularity/1604211)
+
 ## gpt-oss
 
 2025년 8월 5일에 공개된 OpenAI의 오픈 소스 모델. [문서](/docs/wiki/large-language-model.md#gpt-oss) 참조.
