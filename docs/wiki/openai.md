@@ -177,7 +177,7 @@ AGI의 도래라고 평가하는 사람도 있다. 그만큼 성능이 뛰어나
 2026년 12월 14일에 공개된 OpenAI의 Computer 인터페이스.
 
 [Meet Skydive](https://openai.com/index/meet-skydive/)
-[\[한국어\]](https://openai.com/ko-KR/index/meet-skydive/#a-new-era-of-computing)
+[\[한국어\]](https://openai.com/ko-KR/index/meet-skydive/)
 
 Pro 사용자에게 공개되며 Pro 100 사용자 기준 주 5시간만 제공한다.
 
@@ -194,6 +194,9 @@ Sota AI에서 실시간 플레이가 가능한 수준이다.
 손 글씨 영상을 보고 글씨를 추적하는 테스트를 진행했고, 맞췄다.
 - [gpt 6.3 astra can figure out HIDDEN HANDWRITTEN MESSAGES simply using video + audio footage](https://x.com/techguyver/status/2131599554143510807)
 - [Astra 6.3한테 나도 한번 종이 안 보고 글씨 추적 맡겨 봄](https://gall.dcinside.com/thesingularity/1604211)
+
+[세절된 종이를 복구하는](https://x.com/thijs/status/2132926162313920640) 모습은 가히 충격적인데,
+동시에 4개의 이미지를 섞었는데도 20분만에 모두 복구해냈다.
 
 ## gpt-oss
 
