@@ -855,6 +855,20 @@ Computer use는 Muse가 작업하는 공간이다.
 코딩의 경우 Muse가 서버를 호스팅하고, 브라우저를 통해 접근하도록 시켰는데,
 접근할 수 없었다. 아마도 뮤즈 브라우저 환경과 격리된 것으로 보인다.
 
+### Naver Bird
+
+네이버가 2026년 12월 16일 공개한 AI 에이전트 서비스. [Muse](#meta-muse)와 같은 서비스다.
+
+[AI 얼리버드, bird](https://ebird.ai/about/)
+
+네이버 자체 서비스를 포함하여 Kream 등 연동을 제공한다.
+
+[버드 서비스 개인정보 처리 안내](https://help.naver.com/service/30057/contents/25904?lang=ko&osType=COMMONOS)에 따르면 개인정보 위탁 업체로 [OpenAI](/docs/wiki/openai.md)가 있다.
+아마도 신뢰도가 높은 OpenAI 모델로 우선 제공하여 시장 선점하려는 것으로 추정.
+이후엔 자체 모델로 전환하지 않을까.
+
+일일 사용량을 제공하는데 100% 기준으로 확인 가능하여 어느 정도인지 가늠하긴 어렵다.
+
 ## Hugging Face
 
 머신러닝으로 어플리케이션을 구축하는 개발 도구를 만들고,
