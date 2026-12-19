@@ -846,6 +846,14 @@ ChatGPT와 같은 챗봇과 클라우드 computer use를 제공한다.
 [Meta의 개인 AI 에이전트 ‘Muse’ 한국 출시 | Meta 소개](https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/)\
 12월 10일 한국에 Muse가 출시되었다.
 
+> 2.2 *Model-Specific Availability*. Certain Meta Models are not available in all jurisdictions where the Services are otherwise available. For each Meta Model listed below, you may not access that Meta Model from, and you may not make the Meta Model or Integrated Products that use that Meta Model available to or permit access by End Users located in, the jurisdictions identified below:
+> - Muse Wonder: South Korea
+> - Muse Wonder Full: South Korea
+> - Muse Video 2: Illinois, Texas
+
+[Meta Model API Model Designation and Geographic Use Policy](https://dev.meta.ai/legal/geographic-use-policy)\
+단, 12월 기준으로 고급 모델은 사용 불가하다.
+
 모델은 고정적이다.
 작업에 따라 메인 챗봇과 처리 에이전트가 분리되어 있는 것으로 보인다.
 
