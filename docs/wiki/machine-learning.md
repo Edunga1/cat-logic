@@ -863,6 +863,9 @@ Computer use는 Muse가 작업하는 공간이다.
 코딩의 경우 Muse가 서버를 호스팅하고, 브라우저를 통해 접근하도록 시켰는데,
 접근할 수 없었다. 아마도 뮤즈 브라우저 환경과 격리된 것으로 보인다.
 
+[Muse Network: Connect Your Muses and Get More Done Together](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/)\
+12월 21일에는 뮤즈간 협업할 수 있는 Network 기능이 추가되었다.
+
 ### Naver Bird
 
 네이버가 2026년 12월 16일 공개한 AI 에이전트 서비스. [Muse](#meta-muse)와 같은 서비스다.
@@ -876,6 +879,9 @@ Computer use는 Muse가 작업하는 공간이다.
 이후엔 자체 모델로 전환하지 않을까.
 
 일일 사용량을 제공하는데 100% 기준으로 확인 가능하여 어느 정도인지 가늠하긴 어렵다.
+
+타 제품과 차이점은 친구 기능이다.
+친구 추가하면 버드를 통해 친구에게 협업이나 메시지를 전달할 수 있다.
 
 ## Hugging Face
 
