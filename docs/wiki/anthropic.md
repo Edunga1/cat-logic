@@ -121,8 +121,9 @@ ChatGPT의 프롬프트에서도 Dalle를 사용할 때 유명인의 작품을 �
 ### 모델 역사
 
 - [2026-09-02 Fable 5.1, Mythos 5.1](https://www.anthropic.com/claude-fable-and-mythos-5-1) 배포했다. Fable은 Mythos에 보호 장치가 추가된 모델로, Mythos는 미국 내 사용자에게만 접근 제한되었다.
-- [2026-09-22 Opus 5.5](https://www.anthropic.com/claude-opus-5-5) 배포했다.
-- [2026-09-28 Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5) 배포했다.
+- [2026-09-22 Opus 5.5](https://www.anthropic.com/claude-opus-5-5) 배포
+- [2026-09-28 Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5) 배포
+- [2026-12-21 Opus 5.6와 Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) 배포
 
 ## Claude Code
 
