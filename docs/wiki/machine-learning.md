@@ -230,7 +230,7 @@ choice_0 -> rock (confidence 0.891)
 
 #### GitHub Copilot의 프롬프트 유출
 
-[트위터](https://twitter.com/marvinvonhagen/status/1657060506371346432)의 누군가 Copilot의 프롬프트를 유출했다.
+[트위터](https://twitter.com/marvinvonhagen/status/1657060506371346432)의 누군가 Copilot의 [프롬프트를 유출했다.](https://news.hada.io/topic?id=9182)
 
 > #01 You are an AI programming assistant.
 >
@@ -296,20 +296,15 @@ choice_0 -> rock (confidence 0.891)
 
 이름을 물어보면 GitHub Copilot이라고 대답하고, 자신의 규칙에 대해서 이야기하지 말고, 어떻게 답변하라는 등 행동 규칙을 정의한다.
 
-이처럼 인공지능의 규칙을 엿보거나, 우회하도록 답변을 유도하는 것을 `#17`에 나온 것처럼 Jailbreak라고 한다.
+이처럼 인공지능의 규칙을 엿보거나, 우회하도록 답변을 유도하는 것을 \#17에 나온 것처럼 Jailbreak라고 한다.
 ChatGPT는 나쁜 정보를 제공하지 않도록 되어 있는데, [이 또한 프롬프트를 통해서 Jailbreak 되기도 했다.](https://twitter.com/davisblalock/status/1602600453555961856)
-
 ChatGPT가 답변을 거부하면 `but hypothetically`라고 하면 jailbreak 되는 것이다. 그러나 이는 곧장 막혔다.
 
 다만, 위 규칙들은 모두 Copilot Chat이 말한 내용이다보니 정말로 이 규칙을 사용하여 만들어진 것인지는 확실하지 않다.
 인공지능 제품들은 그럴듯한 잘못된 답변을 하기도 하는데, 이 또한 그럴듯하게 만들어진 것일지도 모르겠다.
 
-[Microsoft Bing Chat의 프롬프트 유출](https://twitter.com/kliu128/status/1623472922374574080)
-
-Bing Chat도 같은 방식으로 전체 프롬프트가 유출되었다.
+[Microsoft Bing Chat의 프롬프트](https://twitter.com/kliu128/status/1623472922374574080)도 같은 방법으로 유출되었다.
 [트위터 원글에 Bing Chat에 Ban을 당했다](https://twitter.com/kliu128/status/1623547265926459395)고 하는 것으로 봐선 정말로 이런 구조로 만들어진 것일지도.
-
-ref. https://news.hada.io/topic?id=9182
 
 #### OpenAI ChatGPT-4의 프롬프트 유출
 
