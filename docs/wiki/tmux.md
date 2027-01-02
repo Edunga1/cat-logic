@@ -10,7 +10,7 @@ Terminal Multiplexer.
 
 https://github.com/tmux/tmux
 
-`brew install tmux`로 설치하자.
+`brew install tmux`로 설치하자. `tmxu` 명령어를 제공한다.
 
 **Preview:**
 
@@ -66,12 +66,14 @@ set -g prefix C-a
 
 ## Tmuxinator
 
-tmux 설정을 파일로 관리하는 도구.
-`tmuxinator` 명령어를 통해 tmux 설정을 yaml 파일로 관리 및 실행한다.
+tmux 설정을 파일로 관리하고 실행할 수 있는 도구.
 
 https://github.com/tmuxinator/tmuxinator
 
-내 설정 파일 예시.
+`brew install tmuxinator`로 설치하자.
+`tmuxinator` 명령어를 제공하는데 명렁어가 길어서 `tmuxn` alias 만들어서 사용하는 중.
+
+다음과 같이 창 및 분할 pane 레이아웃을 저장할 수 있다.
 
 ```yaml
 name: cat
@@ -91,7 +93,7 @@ windows:
         - npm run develop
 ```
 
-- 4개의 창을 생성
+- 4개의 창을 생성(editor, cli, site, server)
 - 3번째 창은 `../cat-logic-site`를 루트로, 하나의 pane에서 `vi`를 실행
 - 4번째 창은 `../cat-logic-site`를 루트로, 좌우 분할 레이아웃을 사용
   - 첫 번째 pane은 빈 상태
@@ -99,9 +101,6 @@ windows:
 
 설정 파일을 `~/.config/tmuxinator/`에 저장하여 전역으로 사용하거나
 디렉토리 루트 `./.tmuxinator.yml`에 저장하여 지역적으로 사용할 수 있다.
-
-`tmuxinator` 명령어를 제공한다.
-명렁어가 길어서 `tmuxn` alias 만들어서 사용하는 중.
 
 ### 지역적으로 사용할 경우
 
